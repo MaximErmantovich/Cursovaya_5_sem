@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="643.0" prefWidth="1105.0" style="-fx-background-color: #151378;" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.cursach.client.controllers.EmployeeAccountController">
+   <children>
+      <AnchorPane layoutX="263.0" layoutY="101.0" prefHeight="545.0" prefWidth="842.0" style="-fx-background-color: #fafafc;">
+         <children>
+            <Label layoutX="310.0" layoutY="14.0" text="Аккаунт сотрудника">
+               <font>
+                  <Font size="36.0" />
+               </font>
+            </Label>
+            <TextField fx:id="usernameField" editable="false" layoutX="436.0" layoutY="105.0">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </TextField>
+            <PasswordField fx:id="passwordField" editable="false" layoutX="436.0" layoutY="174.0">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </PasswordField>
+            <Label layoutX="233.0" layoutY="105.0" text="Логин">
+               <font>
+                  <Font size="28.0" />
+               </font>
+            </Label>
+            <Label layoutX="233.0" layoutY="174.0" text="Пароль">
+               <font>
+                  <Font size="28.0" />
+               </font>
+            </Label>
+            <Label layoutX="236.0" layoutY="238.0" text="Имя">
+               <font>
+                  <Font size="28.0" />
+               </font>
+            </Label>
+            <Label layoutX="233.0" layoutY="298.0" text="Фамилия">
+               <font>
+                  <Font size="28.0" />
+               </font>
+            </Label>
+            <Label layoutX="233.0" layoutY="362.0" text="Почта">
+               <font>
+                  <Font size="28.0" />
+               </font>
+            </Label>
+            <TextField fx:id="nameField" editable="false" layoutX="436.0" layoutY="238.0">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </TextField>
+            <TextField fx:id="surnameField" editable="false" layoutX="436.0" layoutY="298.0">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </TextField>
+            <TextField fx:id="emailField" editable="false" layoutX="436.0" layoutY="362.0">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </TextField>
+            <Label layoutX="228.0" layoutY="491.0" text="День рождения">
+               <font>
+                  <Font size="28.0" />
+               </font>
+            </Label>
+            <DatePicker fx:id="birthDatePicker" editable="false" layoutX="439.0" layoutY="488.0" prefHeight="40.0" prefWidth="223.0" />
+            <Label layoutX="236.0" layoutY="430.0" text="Телефон">
+               <font>
+                  <Font size="28.0" />
+               </font>
+            </Label>
+            <TextField fx:id="phoneField" editable="false" layoutX="439.0" layoutY="430.0">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </TextField>
+         </children>
+      </AnchorPane>
+      <Button layoutX="906.0" layoutY="33.0" mnemonicParsing="false" onAction="#handleLogout" prefHeight="36.0" prefWidth="173.0" text="Выйти из аккаунта">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <Label layoutX="361.0" layoutY="24.0" text="VroomVroomMotors">
+         <font>
+            <Font size="36.0" />
+         </font>
+         <textFill>
+            <LinearGradient endX="1.0" endY="1.0">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="1.0" green="1.0" blue="1.0" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </textFill>
+      </Label>
+
+      <Button layoutX="14.0" layoutY="101.0" mnemonicParsing="false" onAction="#onEditButtonClick" prefHeight="80.0"  prefWidth="233.0" text="Вкладка работы с личными данными" textAlignment="CENTER" wrapText="true">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Button>
+      <Button layoutX="14.0" layoutY="199.0" mnemonicParsing="false" onAction="#CLHandler" prefHeight="47.0" prefWidth="233.0" text="Работа с клиентами">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Button>
+      <Button layoutX="14.0" layoutY="272.0" mnemonicParsing="false" onAction="#OrdersHandler" prefHeight="80.0" prefWidth="233.0" text="Работа с заявками на ТО" textAlignment="CENTER" wrapText="true">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Button>
+      <Button layoutX="14.0" layoutY="381.0" mnemonicParsing="false" onAction="#WarrantyHandler" prefHeight="80.0" prefWidth="233.0" text="Работа с гарантиями" textAlignment="CENTER" wrapText="true">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Button>
+      <Button layoutX="14.0" layoutY="483.0" mnemonicParsing="false" onAction="#ServiceHandler" prefHeight="47.0" prefWidth="233.0" text="Работа с услугами" textAlignment="CENTER" wrapText="true">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Button>
+      <Button layoutX="14.0" layoutY="546.0" mnemonicParsing="false" onAction="#StatHandler" prefHeight="80.0" prefWidth="233.0" text="Отчеты и статистика" textAlignment="CENTER" wrapText="true">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Button>
+      <Button layoutX="723.0" layoutY="33.0" mnemonicParsing="false" onAction="#handleUpdateAcc" prefHeight="36.0" prefWidth="173.0" text="обновить ">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

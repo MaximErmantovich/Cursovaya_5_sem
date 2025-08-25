@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="450.0" prefWidth="672.0" style="-fx-background-color: #151378;" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.cursach.client.controllers.ServiceController">
+   <children>
+      <AnchorPane layoutX="-85.0" layoutY="87.0" prefHeight="386.0" prefWidth="757.0" style="-fx-background-color: #fafafc;">
+         <children>
+            <Label layoutX="240.0" layoutY="14.0" text="Просмотр наших услуг">
+               <font>
+                  <Font size="36.0" />
+               </font>
+            </Label>
+            <TableView fx:id="serviceTable" layoutX="105.0" layoutY="87.0" prefHeight="231.0" prefWidth="627.0">
+               <columns>
+                  <TableColumn fx:id="idColumn" prefWidth="34.666656494140625" text="№" />
+                  <TableColumn fx:id="nameColumn" prefWidth="307.33331298828125" text="название услуги" />
+                  <TableColumn fx:id="descriptionColumn" prefWidth="284.66668701171875" text="описание услуги" />
+               </columns>
+            </TableView>
+            <Button layoutX="558.0" layoutY="336.0" mnemonicParsing="false" onAction="#handleBack" prefHeight="36.0" prefWidth="173.0" text="Назад">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Button>
+            <Button layoutX="88.0" layoutY="336.0" mnemonicParsing="false" onAction="#handleButtonClick" text="Доступные машины">
+               <font>
+                  <Font size="22.0" />
+               </font>
+            </Button>
+         </children>
+      </AnchorPane>
+      <Button layoutX="468.0" layoutY="23.0" mnemonicParsing="false" onAction="#openRegistration1" prefHeight="36.0" prefWidth="173.0" text="Зарегестрироваться">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <Label layoutX="120.0" layoutY="14.0" text="VroomVroomMotors">
+         <font>
+            <Font size="36.0" />
+         </font>
+         <textFill>
+            <LinearGradient endX="1.0" endY="1.0">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="1.0" green="1.0" blue="1.0" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </textFill>
+      </Label>
+   </children>
+</AnchorPane>

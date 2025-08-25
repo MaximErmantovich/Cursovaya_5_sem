@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="645.0" prefWidth="1105.0" style="-fx-background-color: #151378;" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.cursach.client.controllers.WorkEmployeeAccountController">
+   <children>
+      <AnchorPane layoutX="263.0" layoutY="101.0" prefHeight="545.0" prefWidth="842.0" style="-fx-background-color: #fafafc;">
+         <children>
+            <Label layoutX="310.0" layoutY="14.0" text="Аккаунт сотрудника">
+               <font>
+                  <Font size="36.0" />
+               </font>
+            </Label>
+            <TableView fx:id="clientView" layoutX="15.0" layoutY="79.0" prefHeight="400.0" prefWidth="811.0">
+               <columns>
+                  <TableColumn fx:id="login" prefWidth="76.66668701171875" text="логин" />
+                  <TableColumn fx:id="password" prefWidth="72.0" text="пароль" />
+                  <TableColumn fx:id="name" prefWidth="84.66668701171875" text="имя" />
+                  <TableColumn fx:id="surname" prefWidth="100.66671752929688" text="фамилия" />
+                  <TableColumn fx:id="DateColumn" prefWidth="106.6666259765625" text="дата рождения" />
+                  <TableColumn fx:id="phone" minWidth="0.0" prefWidth="104.6666259765625" text="телефон" />
+                  <TableColumn fx:id="email" prefWidth="89.3333740234375" text="почта" />
+                  <TableColumn fx:id="vip" prefWidth="76.66668701171875" text="vip" />
+                  <TableColumn fx:id="license" prefWidth="95.33333333333337" text="права" />
+               </columns>
+            </TableView>
+            <Button layoutX="105.0" layoutY="492.0" mnemonicParsing="false" onAction="#handleAdd" prefHeight="36.0" prefWidth="173.0" text="добавить">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Button>
+            <Button layoutX="324.0" layoutY="492.0" mnemonicParsing="false" onAction="#handleDeleteAcc" prefHeight="36.0" prefWidth="173.0" text="удалить">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Button>
+            <Button layoutX="592.0" layoutY="492.0" mnemonicParsing="false" onAction="#handleUpdate" prefHeight="36.0" prefWidth="173.0" text="обновить">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Button>
+         </children>
+      </AnchorPane>
+      <Button layoutX="906.0" layoutY="33.0" mnemonicParsing="false" onAction="#handleLogout" prefHeight="36.0" prefWidth="173.0" text="Выйти из аккаунта">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
+      <Label layoutX="361.0" layoutY="24.0" text="VroomVroomMotors">
+         <font>
+            <Font size="36.0" />
+         </font>
+         <textFill>
+            <LinearGradient endX="1.0" endY="1.0">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="1.0" green="1.0" blue="1.0" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </textFill>
+      </Label>
+
+      <Button layoutX="14.0" layoutY="101.0" mnemonicParsing="false" onAction="#onEditButtonClick" prefHeight="80.0"  prefWidth="233.0" text="Вкладка работы с личными данными" textAlignment="CENTER" wrapText="true">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Button>
+      <Button layoutX="14.0" layoutY="199.0" mnemonicParsing="false" onAction="#CLHandler" prefHeight="47.0" prefWidth="233.0" text="Работа с клиентами">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Button>
+      <Button layoutX="14.0" layoutY="272.0" mnemonicParsing="false" onAction="#OrdersHandler" prefHeight="80.0" prefWidth="233.0" text="Работа с заявками на ТО" textAlignment="CENTER" wrapText="true">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Button>
+      <Button layoutX="14.0" layoutY="381.0" mnemonicParsing="false" onAction="#WarrantyHandler" prefHeight="80.0" prefWidth="233.0" text="Работа с гарантиями" textAlignment="CENTER" wrapText="true">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Button>
+      <Button layoutX="14.0" layoutY="483.0" mnemonicParsing="false" onAction="#ServiceHandler" prefHeight="47.0" prefWidth="233.0" text="Работа с услугами" textAlignment="CENTER" wrapText="true">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Button>
+      <Button layoutX="14.0" layoutY="546.0" mnemonicParsing="false" onAction="#StatHandler" prefHeight="80.0" prefWidth="233.0" text="Отчеты и статистика" textAlignment="CENTER" wrapText="true">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

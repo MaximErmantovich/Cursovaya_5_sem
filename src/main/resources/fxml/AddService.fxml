@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="200.0" prefWidth="400.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.cursach.client.controllers.AddServiceController">
+    <children>
+        <Label layoutX="14.0" layoutY="14.0" text="Добавить услугу" />
+        <Label layoutX="14.0" layoutY="54.0" text="Название услуги:" />
+        <TextField fx:id="serviceNameField" layoutX="150.0" layoutY="50.0" prefWidth="200.0" />
+        <Label layoutX="14.0" layoutY="94.0" text="Описание услуги:" />
+        <TextField fx:id="serviceDescriptionField" layoutX="150.0" layoutY="90.0" prefWidth="200.0" />
+        <Button layoutX="27.0" layoutY="140.0" mnemonicParsing="false" onAction="#handleAddService" text="Добавить" />
+      <Button layoutX="213.0" layoutY="140.0" mnemonicParsing="false" onAction="#handleBack" text="вернуться " />
+    </children>
+</AnchorPane>

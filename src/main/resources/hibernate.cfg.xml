@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD//EN"
+        "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+
+    <session-factory>
+        <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+        <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/vroomrentals</property>
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password">_maximka_2004</property>
+        <property name="hibernate.connection.pool_size">20</property>
+        <property name="show_sql">false</property>
+        <property name="dialect">org.hibernate.dialect.MySQLDialect</property>
+        <property name="hibernate.current_session_context_class">thread</property>
+        <property name="hibernate.connection.CharSet">utf8</property>
+        <property name="hibernate.connection.characterEncoding">utf8</property>
+        <property name="hibernate.connection.useUnicode">true</property>
+        <property name="hibernate.hbm2ddl.auto">update</property>
+        <property name="hibernate.show_sql">true</property>
+        <property name="hibernate.format_sql">true</property>
+
+        <mapping class="com.example.cursach.server.Entities.Characteristics"/>
+        <mapping class="com.example.cursach.server.Entities.Warranty"/>
+        <mapping class="com.example.cursach.server.Entities.Role"/>
+        <mapping class="com.example.cursach.server.Entities.Person"/>
+        <mapping class="com.example.cursach.server.Entities.User"/>
+        <mapping class="com.example.cursach.server.Entities.Client"/>
+        <mapping class="com.example.cursach.server.Entities.Car"/>
+        <mapping class="com.example.cursach.server.Entities.Employee"/>
+        <mapping class="com.example.cursach.server.Entities.Orders"/>
+        <mapping class="com.example.cursach.server.Entities.Service"/>
+    </session-factory>
+</hibernate-configuration>

@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="615.0" prefWidth="1128.0" style="-fx-background-color: #151378;" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.cursach.client.controllers.WorkClientAccountController">
+    <children>
+        <AnchorPane layoutX="295.0" layoutY="101.0" prefHeight="514.0" prefWidth="833.0" style="-fx-background-color: #fafafc;">
+            <children>
+                <Label layoutX="174.0" layoutY="14.0" text="Аккаунт клиента">
+                    <font>
+                        <Font size="36.0" />
+                    </font>
+                </Label>
+                <Button layoutX="200.0" layoutY="451.0" onAction="#handleSubmitRequest" mnemonicParsing="false" prefHeight="47.0" prefWidth="223.0" text="Отправить">
+                    <font>
+                        <Font size="22.0" />
+                    </font>
+                </Button>
+                <Label layoutX="80.0" layoutY="82.0" text="Форма на ТО">
+                    <font>
+                        <Font size="36.0" />
+                    </font>
+                </Label>
+                <TextField fx:id="vin"  layoutX="197.0" layoutY="143.0">
+                    <font>
+                        <Font size="18.0" />
+                    </font>
+                </TextField>
+                <Label layoutX="143.0" layoutY="143.0" text="VIN">
+                    <font>
+                        <Font size="28.0" />
+                    </font>
+                </Label>
+                <Label layoutX="129.0" layoutY="212.0" text="Дата">
+                    <font>
+                        <Font size="28.0" />
+                    </font>
+                </Label>
+                <DatePicker fx:id="birthDatePicker" layoutX="197.0" layoutY="212.0" prefHeight="40.0" prefWidth="223.0" />
+            <TextField fx:id="words" layoutX="197.0" layoutY="268.0">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </TextField>
+            <Label layoutX="14.0" layoutY="268.0" text="Комментарии">
+               <font>
+                  <Font size="28.0" />
+               </font>
+            </Label>
+            <ComboBox fx:id="serviceComboBox" layoutX="197.0" layoutY="330.0" prefHeight="47.0" prefWidth="223.0" />
+            <Label layoutX="109.0" layoutY="334.0" text="Услуга">
+               <font>
+                  <Font size="28.0" />
+               </font>
+            </Label>
+            </children>
+        </AnchorPane>
+        <Button layoutX="906.0" layoutY="33.0" mnemonicParsing="false" onAction="#handleLogout" prefHeight="36.0" prefWidth="173.0" text="Выйти из аккаунта">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Button>
+        <Label layoutX="361.0" layoutY="24.0" text="VroomVroomMotors">
+            <font>
+                <Font size="36.0" />
+            </font>
+            <textFill>
+                <LinearGradient endX="1.0" endY="1.0">
+                    <stops>
+                        <Stop>
+                            <color>
+                                <Color />
+                            </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                            <color>
+                                <Color red="1.0" green="1.0" blue="1.0" />
+                            </color>
+                        </Stop>
+                    </stops>
+                </LinearGradient>
+            </textFill>
+        </Label>
+
+        <Button layoutX="14.0" layoutY="101.0" mnemonicParsing="false" onAction="#onEditButtonClick" prefHeight="80.0" prefWidth="233.0" text="Вкладка работы с личными данными" textAlignment="CENTER" wrapText="true">
+            <font>
+                <Font size="22.0" />
+            </font>
+        </Button>
+        <Button layoutX="14.0" layoutY="199.0" mnemonicParsing="false" onAction="#handleBecomeVIP" prefHeight="47.0" prefWidth="233.0" text="Стать VIP клиентом">
+            <font>
+                <Font size="22.0" />
+            </font>
+        </Button>
+        <Button layoutX="14.0" layoutY="272.0" mnemonicParsing="false" onAction="#handleWriteFeedback" prefHeight="80.0" prefWidth="233.0" text="Написать отзыв" textAlignment="CENTER" wrapText="true">
+            <font>
+                <Font size="22.0" />
+            </font>
+        </Button>
+        <Button layoutX="14.0" layoutY="381.0" mnemonicParsing="false" onAction="#handleApplyForTO" prefHeight="80.0" prefWidth="233.0" text="Оформить заявку на ТО" textAlignment="CENTER" wrapText="true">
+            <font>
+                <Font size="22.0" />
+            </font>
+        </Button>
+        <Button layoutX="14.0" layoutY="483.0" mnemonicParsing="false" onAction="#handleStat" prefHeight="80.0" prefWidth="233.0" text="Посмотреть личную статистику " textAlignment="CENTER" wrapText="true">
+            <font>
+                <Font size="22.0" />
+            </font>
+        </Button>
+        <!--      <Button layoutX="14.0" layoutY="578.0" mnemonicParsing="false" onAction="#onEditButtonClick" prefHeight="36.0" prefWidth="233.0" text="удалить акк" textAlignment="CENTER" wrapText="true">-->
+        <!--         <font>-->
+        <!--            <Font size="22.0" />-->
+        <!--         </font>-->
+        <!--      </Button>-->
+    </children>
+</AnchorPane>

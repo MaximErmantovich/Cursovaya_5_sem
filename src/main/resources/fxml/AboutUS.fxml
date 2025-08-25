@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" spacing="20" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/22" fx:controller="com.example.cursach.client.controllers.AboutUsController">
+   <children>
+      <AnchorPane prefHeight="375.0" prefWidth="673.0" style="-fx-background-color: #151378;">
+         <children>
+            <AnchorPane layoutX="-85.0" layoutY="87.0" prefHeight="465.0" prefWidth="757.0" style="-fx-background-color: #fafafc;">
+               <children>
+                  <Label layoutX="340.0" layoutY="14.0" text="О нас">
+                     <font>
+                        <Font size="36.0" />
+                     </font>
+                  </Label>
+                  <ImageView fitHeight="215.0" fitWidth="496.0" layoutX="101.0" layoutY="67.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="/photo_2024-12-15_02-52-49.jpg" />
+                     </image>
+                  </ImageView>
+                  <TextArea layoutX="101.0" layoutY="291.0" prefHeight="160.0" prefWidth="641.0" text="VROOM VROOM Motors — ваш надежный партнер в мире продажи автомобилей и &#10;совместного гарантийного обслуживания в Беларуси.&#10;Наша история началась в 2005 году, когда четыре друга-автолюбителя решили создать &#10;уникальный автосалон, который бы предоставлял возможность людям не только приобрести&#10;качественные автомобили, но и получать гарантированное обслуживание на протяжении &#10;всего срока эксплуатации. Страсть к автомобилям и желание сделать их доступными для &#10;всех стали основой для создания VROOM VROOM Motors.&#10;С первого дня нашей деятельности мы стремились предложить нашим клиентам &#10;широкий выбор автомобилей высокого качества по конкурентоспособным ценам. &#10;Мы уверены, что каждый человек заслуживает надежного и безопасного автомобиля &#10;для своих поездок. Поэтому мы тщательно подбираем наш автопарк, включая только самые &#10;современные и проверенные модели различных марок и классов.&#10;С годами VROOM VROOM Motors стала одной из ведущих компаний по продаже автомобилей&#10;в Беларуси. Наша репутация строится на высоком уровне обслуживания, индивидуальном &#10;подходе к каждому клиенту и превосходном качестве предоставляемых услуг. &#10;Мы гордимся тем, что наши клиенты всегда получают автомобили в отличном состоянии,&#10;с полным пакетом документов и готовые к эксплуатации.&#10;Команда VROOM VROOM Motors состоит из опытных и дружелюбных профессионалов,&#10;которые всегда готовы помочь вам выбрать идеальный автомобиль для ваших нужд. &#10;Мы стремимся сделать процесс покупки простым, удобным и безопасным, &#10;чтобы вы могли наслаждаться своим новым автомобилем без лишних забот.&#10;Кроме того, мы предлагаем уникальную программу совместного гарантийного &#10;обслуживания, которая позволяет нашим клиентам быть уверенными в надежности их &#10;автомобиля. Наша команда профессиональных механиков всегда готова поддерживать ваш &#10;автомобиль в идеальном состоянии, обеспечивая высокое качество обслуживания и &#10;оригинальные запчасти.&#10;Наша миссия — предоставить клиентам незабываемый опыт покупки автомобиля, который &#10;сочетает в себе качество, надежность и отличное обслуживание. Мы гордимся тем, что &#10;многие наши клиенты становятся постоянными и рекомендуют нас своим друзьям и знакомым.&#10;Если вам нужен новый или подержанный автомобиль, обратитесь к нам. &#10;VROOM VROOM Motors всегда готова предложить вам лучший выбор автомобилей и отличный сервис. &#10;Доверьтесь нам, и мы сделаем вашу покупку по-настоящему незабываемой!">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </TextArea>
+                  <ImageView fitHeight="215.0" fitWidth="287.0" layoutX="422.0" layoutY="67.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="/photo_2024-01-22_02-30-46.jpg" />
+                     </image>
+                  </ImageView>
+               </children>
+            </AnchorPane>
+            <Button layoutX="468.0" layoutY="23.0" mnemonicParsing="false" onAction="#handleBack" prefHeight="36.0" prefWidth="173.0" text="Назад">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Button>
+            <Label layoutX="120.0" layoutY="14.0" text="VroomVroomMotors">
+               <font>
+                  <Font size="36.0" />
+               </font>
+               <textFill>
+                  <LinearGradient endX="1.0" endY="1.0">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color />
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="1.0" green="1.0" blue="1.0" />
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </textFill>
+            </Label>
+            <ImageView fitHeight="107.0" fitWidth="101.0" layoutX="7.0" onMouseClicked="#handleImageClick" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="/Logo.png" />
+               </image>
+            </ImageView>
+         </children>
+      </AnchorPane>
+   </children>
+    <!-- Добавьте другие элементы интерфейса здесь -->
+</VBox>

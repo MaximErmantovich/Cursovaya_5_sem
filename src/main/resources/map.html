@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Office Locations</title>
+    <style>
+        #map {
+            height: 600px;
+            width: 100%;
+        }
+    </style>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+</head>
+<body>
+<div id="map"></div>
+<script>
+    var map = L.map('map').setView([53.9040, 27.5515], 13);
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+    }).addTo(map);
+
+    var offices = [
+        [53.92536, 27.59435, "Офис-1"],
+        [53.9119585, 27.5949727, "Офис-2"],
+        [53.9045, 27.5520, "Офис-3"]
+    ];
+
+    offices.forEach(function(office) {
+        L.marker(office.slice(0, 2)).addTo(map)
+            .bindPopup(office[2]);
+    });
+</script>
+</body>
+</html>
